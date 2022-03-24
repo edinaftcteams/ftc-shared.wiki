@@ -9,6 +9,6 @@
 ## Useful Functions
 
 - [Arm Gravity Compensation](../blob/master/UsefulFunctions/ArmGravityCompensation.md)
-- [Encode Ticks](../)
+- [Encoder Ticks](../blob/master/UsefulFunctions/EncoderTicks.md)
 - [Low Pass Filter](../blob/master/UsefulFunctions/LowPassFilter.java)
 - [Utility Functions](../blob/master/UsefulFunctions/UtilityFunctions.java)
