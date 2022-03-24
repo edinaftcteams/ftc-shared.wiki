@@ -10,6 +10,3 @@ FTC teams.
 In most cases op mode, classes and other complete units of code are
 location in the repository, while documentation, articles and small code
 snippets are location here in the wiki.
-
-- [Useful Functions](usefulfunctions)
-
