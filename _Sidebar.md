@@ -4,7 +4,7 @@
 - [PID](../blob/master/PID/readme.md)
 - [Sensor Fusion](../blob/master/SensorFusion/SensorFusion.md)
 - [State Machine](../blob/master/GyroStateMachineSample/readme.md)
-- [Team Code Samples](../blob/master/TeamCodeSamples/readme.md)
+- [Team Code Samples](../blob/master/TeamCodeSamples/)
 
 ## Useful Functions
 
