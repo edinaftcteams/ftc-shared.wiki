@@ -20,8 +20,8 @@ In Android Studio, GitHub is the recommended tool for protecting your
 code. Unfortunately it is a bit complicated to make Blocks, OnBot Java
 and GitHub work together.
 
->  **NOTE: If you figure out a simple solution for using Blocks and
->  OnBot Java with GitHub please share it.**
+> **NOTE: If you figure out a simple solution for using Blocks and
+> OnBot Java with GitHub please share it.**
 
 ## Blocks and OnBot Java Backup
 
@@ -35,7 +35,7 @@ name you will go to the file's location on your computer.
 To restore files to the Rev Control Hub use the *Choose Files to
 Restore* button on the *Backup / Restore* tab.
 
-#### Recommended Backup Process
+### Recommended Backup Process
 
 1. After every coding session, or more often if you make a lot of
    changes, backup your work using the *Backup Files* button.
@@ -74,7 +74,7 @@ are the steps for installing it.
    your download folder. Click "Ok". The Op Mode will now be on your
    controller.
 
-### Important Notes:
+### Important Notes
 
 - The zip created when you click "Download Offline Blocks Editor" will
   be created with a name similar to
@@ -87,4 +87,3 @@ are the steps for installing it.
 - Multiple users can connect to the controller at the same time, just
   edit using unique op mode names. Using this takes some cooperation to
   make sure you don't mix up code.
-
