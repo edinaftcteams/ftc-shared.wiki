@@ -3,7 +3,7 @@
 - [Blocks](blocks)
 - [PID](../blob/master/PID/readme.md)
 - [Sensor Fusion](../blob/master/SensorFusion/SensorFusion.md)
-- [State Machine](/blob/master/teamcodesamples/opmodes#state-machine)
+- [State Machine](../blob/master/teamcodesamples/opmodes/readme.md)
 - [Team Code Samples](../blob/master/TeamCodeSamples/)
 
 ## Useful Functions
