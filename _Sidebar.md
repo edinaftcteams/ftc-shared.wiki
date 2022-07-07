@@ -1,7 +1,7 @@
 # Edina FTC Teams
 
 - [Blocks](blocks)
-- [PID](../blob/master/PID/readme.md)
+- [PID](../blob/master/PID/)
 - [Sensor Fusion](../blob/master/SensorFusion/)
 - [State Machine](../blob/master/TeamCodeSamples/OpModes#state-machine)
 - [Team Code Samples](../blob/master/TeamCodeSamples/)
