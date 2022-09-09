@@ -57,7 +57,7 @@ Since GitHub is the method used to protect your code when using Android
 Studio and is also used in FRC, setting up GitHub with Blocks and OnBot
 Java gives you some experience that will be useful in the future.
 
-### Install Git and GitHub Sesktop
+### Install Git and GitHub Desktop
 
 1. Install Git from this link https://git-scm.com/.
 2. Install GitHub Desktop from this link https://desktop.github.com/.
