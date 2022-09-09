@@ -17,8 +17,9 @@ when your control hub dies during inspection at you first competition,
 or define your backup plan now and stick with it.
 
 In Android Studio, GitHub is the recommended tool for protecting your
-code. Unfortunately it is a bit complicated to make Blocks, OnBot Java
-and GitHub work together.
+code. Unfortunately it currently takes a few more manual steps to make
+Blocks, OnBot Java and GitHub work together. But it can be done and the
+instructions are below.
 
 > **NOTE: If you figure out a simple solution for using Blocks and
 > OnBot Java with GitHub please share it.**
@@ -30,7 +31,8 @@ Files* button which creates a zip file that contains all .xml
 configuration files, Blocks .blk and .js files and OnBotJava .java files
 and copies it to your computer. The file name will be displayed next to
 the *Backup Files* button after it is created. Clicking on this file
-name you will go to the file's location on your computer.
+name you will go to the file's location on your computer. Save that
+location to your desktop so it is easy to locate when you need it!
 
 To restore files to the Rev Control Hub use the *Choose Files to
 Restore* button on the *Backup / Restore* tab.
@@ -48,6 +50,42 @@ Restore* button on the *Backup / Restore* tab.
 
 This may seem a little cumbersome, but until GitHub is integrated into
 Blocks and OnBot Java, it is better than losing you code!
+
+## Blocks and OnBot Java in GitHub
+
+Since GitHub is the method used to protect your code when using Android
+Studio and is also used in FRC, setting up GitHub with Blocks and OnBot
+Java gives you some experience that will be useful in the future.
+
+### Install Git and GitHub Sesktop
+
+1. Install Git from this link https://git-scm.com/.
+2. Install GitHub Desktop from this link https://desktop.github.com/.
+3. Have each mentor and coder create a GitHub account.
+4. Run GitHub Desktop and select *Add existing repository...* from the
+   *Add* dropdown in the upper left hand corner.
+5. Enter the path to the folder containing the zip backup files created
+   above. A message will appear indicating that the directory is not a
+   repository, and asking if you want to create it instead.
+6. Click on the *create a repository* link.
+7. On the *Create a new repository* dialog change the contents of the
+   *Name* field to this year's game (powerplay).
+8. Click *Create repository*. This will add a GitHub folder and a file to the local path you entered in step 5.
+9. Click the Publish button to create the repository on GitHub in your
+   team organization.
+
+#### GitHub Commits
+
+Whenever you perform your backups a new zip file will added to the local
+repository (your local backup folder.) In order to move that to GitHub
+in the cloud yo need to *commit* the new file.
+
+Do this after every backup.
+
+1. Run GitHub Desktop and select you repository.
+2. Fill in the Summary and the Description fields with some
+   **meaningful** information and click the *Commit* button.
+3. Then click the *publish* button to move the file to the cloud.
 
 ## Offline Edit
 
