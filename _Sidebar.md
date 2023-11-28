@@ -4,7 +4,7 @@
 - [Sensor Fusion](../blob/master/SensorFusion/)
 - [State Machine](../blob/master/TeamCodeSamples/OpModes#state-machine)
 - [Team Code Samples](../blob/master/TeamCodeSamples/)
-- [GitHub Video](../blob/master/UsefulFunctions/GitHub YouTube.md)
+- [GitHub Video](../blob/master/UsefulFunctions/GitHubYouTube.md)
 
 ## Useful Functions
 
